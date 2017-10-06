@@ -4,4 +4,4 @@
 
 * [Установка](https://github.com/safonovklim/rocket-mac/wiki/Установка)
 
-* [Обновление-на-последнюю-версию](https://github.com/safonovklim/rocket-mac/wiki/Обновление-на-последнюю-версию)
+* [Обновление на последнюю версию](https://github.com/safonovklim/rocket-mac/wiki/Обновление-на-последнюю-версию)
